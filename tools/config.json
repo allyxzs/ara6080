@@ -1,0 +1,33 @@
+{
+ "n": 6080,
+ "name": "City Work & Income Curator",
+ "function": "Calculator of monthly urban income and spending",
+ "palette": "#facc15",
+ "layout": "wallet",
+ "port": 60800,
+ "defaults": [
+  3200.0,
+  1450.0,
+  260.0,
+  4.0
+ ],
+ "result": [
+  1750,
+  1040.0,
+  710.0,
+  22.19
+ ],
+ "inputs": [
+  "Monthly income (all sources)",
+  "Fixed monthly costs (rent, bills, transport pass)",
+  "Variable spending per week (food, rides, extras)",
+  "Weeks in the month"
+ ],
+ "outputs": [
+  "Left after fixed costs",
+  "Variable spending in the month",
+  "Left at month end",
+  "Left at month end (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"36\" width=\"84\" height=\"56\" rx=\"14\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"6\"/><path d=\"M18 52 h84\" stroke=\"#facc15\" stroke-width=\"6\"/><circle cx=\"84\" cy=\"74\" r=\"7\" fill=\"#facc15\"/><path d=\"M34 36 a10 10 0 0 1 10-12 h44\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
