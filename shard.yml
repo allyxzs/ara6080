@@ -1,0 +1,10 @@
+name: ara6080
+version: 0.1.0
+authors:
+  - allyxzs
+description: "City Work & Income Curator — Calculator of monthly urban income and spending (ARA 6080, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6080:
+    main: src/main.cr
